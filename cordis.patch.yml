@@ -1,0 +1,6 @@
+# dsh-cgdg-bid-chenk bundle patch: one Host row that registers a bundled
+# skill provider. The row name resolves from the profile's own node_modules,
+# where installing this bundle links the package.
+- insert:
+    - id: skill-cgdg-bid-chenk
+      name: 'dsh-cgdg-bid-chenk'

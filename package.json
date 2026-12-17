@@ -1,0 +1,40 @@
+{
+  "name": "dsh-cgdg-bid-chenk",
+  "version": "1.0.0",
+  "description": "Host-only DSH bundle that publishes the cgdg-bid-chenk-plugin skill for pre-submission compliance review of central SOE bids and proposals, with a bundled disqualification-risk checklist.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "agent-skill",
+    "bid-compliance"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zbxll20260827/dsh-cgdg-bid-chenk.git"
+  },
+  "license": "MIT"
+}
